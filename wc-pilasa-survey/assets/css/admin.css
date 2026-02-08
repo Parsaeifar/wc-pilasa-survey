@@ -1,0 +1,49 @@
+.pilasa-survey-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    margin: 0 4px;
+    border-radius: 6px;
+    text-decoration: none;
+    transition: all .2s ease;
+}
+
+.pilasa-survey-icon .dashicons {
+    font-size: 18px;
+}
+
+.pilasa-survey-icon.warning {
+    background: #fff3cd;
+    color: #856404;
+}
+
+.pilasa-survey-icon.success {
+    background: #d4edda;
+    color: #155724;
+}
+
+.pilasa-survey-icon.info {
+    background: #d1ecf1;
+    color: #0c5460;
+}
+
+.pilasa-survey-icon.danger {
+    background: #f8d7da;
+    color: #721c24;
+}
+
+.pilasa-survey-icon:hover:not(.disabled) {
+    transform: scale(1.08);
+    box-shadow: 0 2px 6px rgba(0,0,0,.15);
+}
+
+.pilasa-survey-icon.disabled {
+    opacity: .6;
+    cursor: not-allowed;
+}
+
+.pilasa-muted {
+    opacity: .4;
+}

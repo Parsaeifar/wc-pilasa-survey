@@ -1,0 +1,74 @@
+.pilasa-survey-body {
+    font-family: Vazirmatn, sans-serif;
+    background: #f4f6f8;
+    padding: 20px;
+}
+
+.pilasa-survey-card {
+    max-width: 420px;
+    margin: auto;
+    background: #fff;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 8px 30px rgba(0,0,0,.08);
+}
+
+.pilasa-survey-card h2 {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.pilasa-order-info {
+    display: flex;
+    justify-content: space-between;
+    font-size: 13px;
+    margin-bottom: 15px;
+    color: #666;
+}
+
+label {
+    font-size: 14px;
+    margin-top: 10px;
+    display: block;
+}
+
+input[type=range] {
+    width: 100%;
+}
+
+textarea {
+    width: 100%;
+    border-radius: 6px;
+    border: 1px solid #ddd;
+    padding: 8px;
+}
+
+.pilasa-btn {
+    width: 100%;
+    margin-top: 15px;
+    background: #007cba;
+    color: #fff;
+    border: none;
+    padding: 10px;
+    border-radius: 8px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.pilasa-btn:hover {
+    background: #005a87;
+}
+
+.pilasa-success {
+    background: #d4edda;
+    padding: 10px;
+    border-radius: 6px;
+    text-align: center;
+}
+
+.pilasa-info {
+    background: #e2e3e5;
+    padding: 10px;
+    border-radius: 6px;
+    text-align: center;
+}
